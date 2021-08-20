@@ -1,2 +1,0 @@
-
-[Mapa de Historias de Usuario](https://miro.com/welcomeonboard/SUFwdThPMDN0VVpWNzRGTjFsVnliMmhmMTV5Rjh4QU1YUUxUMVRsbHhES2Qyd1lHQWJHczB2aE85QXJVbjZIRnwzMDc0NDU3MzYyNjg0OTU2MzQ0)
