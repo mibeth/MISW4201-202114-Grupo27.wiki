@@ -1,2 +1,1 @@
-* Proyecto IONIC
-  * Integrantes
+Proyecto Ionic
