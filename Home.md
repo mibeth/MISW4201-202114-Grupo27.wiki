@@ -1,4 +1,4 @@
-> # **Proyecto Ionic**
-> ### **Integrantes**
+# **Proyecto Ionic**
+### **Integrantes**
 
 
